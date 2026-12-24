@@ -1,0 +1,33 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://bucheon.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:dd7a4e33d7c75c77f3eba8aa8d6fd2de9f296f1b4400a7a560f4d8be77c81548:h3eFpSw+Zii7FXTJQZjnsQ==
